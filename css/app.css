@@ -18,7 +18,10 @@
 }
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
 html, body { margin: 0; background: var(--bg); color: var(--tx); font: 15px/1.4 var(--sans); -webkit-font-smoothing: antialiased; }
-body { min-height: 100vh; overscroll-behavior-y: none; }
+html, body { width: 100%; max-width: 100%; overflow-x: hidden; overflow-x: clip; overscroll-behavior-x: none; }
+body { min-height: 100vh; overscroll-behavior-y: none; position: relative; }
+main, .sheet, .sheetbody, .sheet.half > .panel { overflow-x: hidden; overflow-x: clip; }
+img, canvas, svg { max-width: 100%; }
 button, input, select, textarea { font: inherit; color: inherit; }
 button { cursor: pointer; }
 a { color: var(--tx); }

@@ -1,5 +1,5 @@
 /* Olympus service worker: works offline after the first visit. */
-const CACHE = 'olympus-1.0.3';
+const CACHE = 'olympus-1.0.4';
 const FILES = [
   './',
   'index.html',

@@ -1,4 +1,4 @@
-# Olympus 1.0.3
+# Olympus 1.0.4
 
 Dark Olympus rework of Kouros: a weekly training log with a marble statue whose muscles take on your rank's material (Wood, Stone, Iron, Marble, Gold, Olympian, each with divisions V to I).
 
