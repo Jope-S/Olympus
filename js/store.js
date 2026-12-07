@@ -1,7 +1,7 @@
 /* Olympus state, dates, units and backups. Everything lives in this device's storage. */
 (function () {
   const O = window.O;
-  O.VERSION = '1.0.2';
+  O.VERSION = '1.0.3';
   const KEY = 'olympus-data-v1';
 
   // ---------- dates ----------
